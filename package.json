@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "@jup-ag/api": "^6.0.48",
+    "@solana/web3.js": "^1.98.4",
+    "@types/node": "^25.0.3",
+    "bs58": "^6.0.0",
+    "cross-fetch": "^4.1.0",
+    "dotenv": "^17.2.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
